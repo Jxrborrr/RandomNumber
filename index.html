@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>(Random Number Analyzer)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ตัววิเคราะห์ตัวเลขสุ่ม</h1>
+
+    <div class="panel">
+      <label for="countInput">จำนวนตัวเลขที่ต้องการสุ่ม:</label>
+      <input type="number" id="countInput" min="1" value="5">
+      <button onclick="generate()">สุ่มตัวเลข</button>
+    </div>
+
+    <div class="panel">
+      <label>ตัวเลขที่สุ่มได้:</label>
+      <div id="numbersBox" class="box">-</div>
+    </div>
+
+    <div class="panel">
+      <button onclick="analyze()">วิเคราะห์ตัวเลข</button>
+    </div>
+
+    <div class="panel">
+      <label>ผลการวิเคราะห์:</label>
+      <div id="statsBox" class="box">-</div>
+    </div>
+
+    <div class="panel">
+      <label for="searchInput">ค้นหาค่า:</label>
+      <input type="number" id="searchInput">
+      <button onclick="searchValue()">ค้นหา</button>
+      <div id="searchBox" class="box" style="margin-top:8px;">-</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
